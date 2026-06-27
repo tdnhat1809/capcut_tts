@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+outputs/
+tts_app.db
+device.json
+test_tts_output.mp3
+tts_result.json
+node_modules/
+dist/
+.env
+.DS_Store
